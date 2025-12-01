@@ -1,0 +1,17 @@
+{
+  "name": "playwright-test",
+  "version": "1.0.0",
+  "description": "Playwright test project",
+  "main": "test1.spec.ts",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
